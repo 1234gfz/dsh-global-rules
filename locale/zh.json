@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "全局规则",
+    "description": "在设置里查看和编辑 ~/.dsh/AGENTS.md，即注入给 AI 的用户全局指令。"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: global-rules
+      name: '@local/dsh-global-rules'
