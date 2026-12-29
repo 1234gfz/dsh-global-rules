@@ -8,7 +8,7 @@
  * 这个文件由官方的 agent-instructions 插件读取,改动下一轮立即生效。
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-global-rules',
+  id: 'dsh-global-rules',
   factory: (require) => {
     var module = { exports: {} }
     var exports = module.exports
@@ -17,7 +17,7 @@ window.__ModuleLoader__.load({
     const React = require('react')
 
     /** 本插件样式归属 id:必须等于模块注册 id(loader entry 名)。 */
-    const STYLE_OWNER_ID = '@local/dsh-global-rules'
+    const STYLE_OWNER_ID = 'dsh-global-rules'
     const SECTION_ID = 'global-rules'
     const NS = 'global-rules'
 
