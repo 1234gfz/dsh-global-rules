@@ -13,12 +13,19 @@ DeepSeek Harness（DSH）的设置面板插件：在一个页面里维护两类�
 
 要求：DSH 桌面端或 Web 端，插件清单包含 `webServer` 与 `systemPrompt` 服务。
 
-```sh
-git clone https://github.com/1234gfz/dsh-global-rules.git
-dsh plugin --profile <你的profile> add ./dsh-global-rules
+在 DSH 的插件管理界面「添加插件」中填入 release tarball 地址（无需本地文件）：
+
+```
+https://github.com/1234gfz/dsh-global-rules/archive/refs/tags/v1.0.1.tar.gz
 ```
 
-也可以在 DSH 的插件管理界面中直接添加本地目录。安装或重载后，在 **设置 → 全局规则** 中看到「全局指令」「压缩与记忆」两个页签。
+或命令行：
+
+```sh
+dsh plugin --profile <你的profile> add https://github.com/1234gfz/dsh-global-rules/archive/refs/tags/v1.0.1.tar.gz
+```
+
+安装或重载后，在 **设置 → 全局规则** 中看到「全局指令」「压缩与记忆」两个页签。包名为 `dsh-global-rules`（1.0.1 起去掉了 `@local/` 前缀）。
 
 > `<你的profile>` 通常是 `desktop` 或 `web`，以当前 DSH 的 profile 为准。
 
