@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-global-rules",
-  "version": "1.0.0",
+  "name": "dsh-global-rules",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "View and edit the global system-prompt rules injected into every AI turn, from the Harness settings panel.",
